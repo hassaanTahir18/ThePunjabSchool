@@ -1,0 +1,68 @@
+.curriculum .container{
+    padding: 30px 45px;
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+}
+
+.left{
+    padding: 30px 45px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+
+}
+
+.h2{
+        font-size: 27px;
+    font-weight: 600;
+    letter-spacing: 0px;
+    text-transform: none;
+        color: #161616;
+}
+
+.left .text{
+    text-align: left;
+}
+
+.left .h3{
+        font-size: 22px;
+    font-weight: 600;
+    letter-spacing: 0px;
+    text-transform: none;
+    color: #223d71;
+    margin-right: 30px;
+}
+.right{
+    padding: 30px 45px;
+    background-color: #1aafff;
+    color: #ffffff;
+    border-color: #1aafff;
+    gap: 24px;
+    display: flex;
+    flex-direction: column;
+}
+
+.right .h2{
+        font-size: 20px;
+    color: #fff;
+    margin-bottom: 25px;
+}
+
+.right .h3{
+        color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.right .text{
+    font-size: 15px;
+        color: #ffffff;
+}
+
+@media (max-width:768px) {
+    .curriculum .container{
+        flex-direction: column;
+        padding: 0px;
+    }
+}

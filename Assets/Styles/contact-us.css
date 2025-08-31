@@ -1,0 +1,153 @@
+.addresses .container{
+    display: flex;
+  flex-wrap: wrap;       /* allows items to move to next line if screen is small */
+  gap: 20px; 
+  background-color: black;
+  padding: 24px 24px;
+}  
+
+.info{
+      flex: 1 1 300px;
+  min-width: 250px;      
+  padding: 20px;
+  border: 2px solid #ddd;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1); 
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+  
+}
+
+.info:hover {
+  transform: translateY(-5px);   
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  border-color: #007BFF;          
+}
+.info .h3{
+        font-size: 26px;
+    letter-spacing: 0px;
+    text-transform: none;
+    color: #fff;
+}
+ 
+.info .text{
+    color: #fff;
+}
+  
+  
+  label.error {
+      color: red;
+      font-size: 14px;
+      margin-top: 4px;
+      display: block;
+    }
+    .fields {
+      padding: 5px;
+      margin: 5px 0;
+    }
+
+    .form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 20px;
+      background-color: #f3f3f3;
+}
+
+/* Container with card style */
+.form .container {
+  max-width: 500px;
+  width: 100%;
+  background: #ffffff;
+  padding: 30px 40px;
+  border-radius: 12px;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* Labels */
+.form label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+  display: block;
+  margin-bottom: 10px;
+}
+
+/* Asterisk styling */
+.form .asterisk {
+  color: red;
+  font-weight: bold;
+}
+
+/* Input fields */
+.form .fields {
+  width: 100%;
+  padding: 12px 15px;
+  margin-top: 6px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form .fields:focus {
+  border-color: #007BFF;
+  box-shadow: 0 0 6px rgba(0, 123, 255, 0.3);
+  outline: none;
+}
+
+/* Submit button */
+.form button {
+  width: 100%;
+  padding: 14px;
+  background: #007BFF;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.form button:hover {
+  background: #0056b3;
+  transform: translateY(-2px);
+}
+
+.form button:active {
+  transform: translateY(0);
+}
+
+
+
+.map .container {
+  text-align: center;
+  padding: 40px 20px;
+  background: #f9f9f9;
+}
+
+.map h2 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #333;
+  
+}
+
+
+.map-container {
+  display: flex;
+  justify-content: center;
+}
+
+.map-container iframe {
+  width: 80%;      /* responsive */
+  max-width: 600px;
+  height: 350px;
+  border: 2px solid #007BFF;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}

@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+body {
+    font-family: "Poppins", sans-serif;
+    overflow-x: hidden;
+}
+
+.history .container{
+    padding: 24px 24px;
+    display: flex;
+    flex-direction: column;
+}
+
+.link{
+    text-decoration: none;
+    color: black;
+    display: flex;
+    gap: 18px;
+}
+
+.span{
+    cursor: default;
+    color:aquamarine;
+    display: flex;
+    gap: 18px;
+}
+
+.content{
+    display: flex;
+    padding: 12px 24px;
+}
+
+.content .images{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 0px 24px;
+}
+
+.hr{
+    flex-basis: unset;
+    height: 12px;
+    background-color: #3db166;
+}
+
+.text{
+    display: flex;
+    flex-direction: column;
+    padding: 45px 23px;
+    gap: 36px;
+}
+
+.statement .container{
+    position: relative;
+}
+.statement .img{
+    
+        
+    width: 100%;
+     
+    
+}
+.statement .container::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.4); /* semi-transparent black */
+  z-index: 0; /* behind the content */
+}
+
+.statement .content{
+
+    position: absolute;
+    top: 0%;
+    right: 0%;
+    left: 0%;
+    bottom: 0%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1;
+}
+.h2{
+        font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 0px;
+    text-transform: none;
+    color: #3db166;
+    margin-bottom: 0px;
+}
+.box{
+    gap: 24px;
+    
+    height: 341px;
+    padding: 24px 12px;
+}
+
+.box .text{
+    padding: 0%;
+}
+
+.campuses .container{
+      display: flex;
+  
+}
+
+.campuses .content{
+    flex-direction: column;
+    max-width: 720px;
+    width: 100%;
+    background-color: #f2f2f2;
+    justify-content: center;
+    align-content: center;
+    gap: 24px;
+}
+.campuses .h2{
+    color: black;
+}
+
+.campuses .text{
+    padding: 0%;
+}
+
+@media (max-width:768px) {
+   
+    .history .content{
+        flex-direction: column;
+        padding: 0%;
+    }
+    .content .images{
+        max-width: 315px;
+        width: 100%;
+    }
+    .statement .content{
+        flex-direction: column;
+    }
+    .campuses .container{
+        flex-direction: column-reverse;
+    }
+}
