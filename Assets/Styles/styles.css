@@ -540,4 +540,9 @@ body {
     flex-direction: column;
     gap: 12px;
   }
+  .image-executive{
+    width: 100%;   /* take full width of the screen/container */
+  height: auto;  /* keep aspect ratio */
+  display: block;
+  }
 }
