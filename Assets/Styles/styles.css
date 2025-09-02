@@ -262,7 +262,7 @@ body {
 }
 
 .swiper-slide:hover{
-    border-color: #3498db;           /* blue border on hover */
+    border-color: #3498db;           
   box-shadow: 0 8px 20px rgba(52,152,219,0.5);
 }
 
@@ -299,8 +299,8 @@ body {
     margin-right: 30px;
         
             font-weight: 700;
-            white-space: nowrap;   /* prevents line breaks */
-  overflow: hidden;      /* hides overflow if text too long */
+            white-space: nowrap; 
+  overflow: hidden;      
   text-overflow: ellipsis;
 }
 
@@ -316,10 +316,10 @@ body {
 
 .hr{
     
-    width: 100%;       /* makes it span horizontally */
-  height: 1px;       /* thickness */
-  border: none;      /* remove default border */
-  background: #333;  /* color of line */
+    width: 100%;   
+  height: 1px;     
+  border: none;    
+  background: #333; 
   flex-basis: 100%;
 }
 
@@ -347,6 +347,10 @@ body {
     flex-direction: column;
     
     
+}
+
+.img-executive{
+  width: 50%;
 }
 
 .main{
@@ -392,7 +396,7 @@ body {
     margin: 0%;
 }
 
-.footer-link{
+.footer a{
     text-decoration: none;
     color: #ffffff;
 }
@@ -409,7 +413,7 @@ body {
     gap: 12px;
 }
 
-/* Hide toggle on large screens */
+
 .menu-toggle {
   display: none;
   font-size: 2rem;
@@ -422,11 +426,11 @@ body {
   right: 20px;
 }
 
-/* Mobile menu container */
+
 .mobile-menu {
   position: fixed;
   top: 0;
-  right: -100%; /* Hidden by default */
+  right: -100%; 
   width: 100%;
   height: 100%;
   background: #222;
@@ -437,12 +441,12 @@ body {
   align-items: center;
 }
 
-/* Active menu state */
+
 .mobile-menu.active {
-  right: 0; /* Slide in */
+  right: 0; 
 }
 
-/* Menu list styling */
+
 .mobile-menu ul {
   list-style: none;
   padding: 0;
@@ -469,6 +473,7 @@ body {
 
 
 @media (max-width: 768px) {
+  
   .li{
     display: none;
   }
@@ -540,9 +545,14 @@ body {
     flex-direction: column;
     gap: 12px;
   }
-  .image-executive{
-    width: 100%;   /* take full width of the screen/container */
-  height: auto;  /* keep aspect ratio */
+
+  .history .img{
+    width: 100%;
+    height: 821px;
+  }
+  .img-executive{
+    width: 100% !important ;
+  height: auto !important;  
   display: block;
   }
 }

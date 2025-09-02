@@ -67,8 +67,8 @@ body {
   left: 0;
   right: 0;
   bottom: 0;
-  background: rgba(0,0,0,0.4); /* semi-transparent black */
-  z-index: 0; /* behind the content */
+  background: rgba(0,0,0,0.4); 
+  z-index: 0; 
 }
 
 .statement .content{
@@ -123,7 +123,9 @@ body {
 .campuses .text{
     padding: 0%;
 }
-
+.block-img{
+    display: none;
+}
 @media (max-width:768px) {
    
     .history .content{
@@ -139,5 +141,20 @@ body {
     }
     .campuses .container{
         flex-direction: column-reverse;
+    }
+    .history .img{
+        height: 300px;
+    }
+    .campuses .img,.block-img,.view-img{
+        width: 100%;
+    }
+    .campuses .content{
+        width: unset;
+    }
+    .view-img{
+        display: none;
+    }
+    .block-img{
+        display: unset;
     }
 }
